@@ -1,6 +1,6 @@
 # Gestion des étudiants
  
-Application de bureau simple en JavaFX qui permet de gérer une liste d’étudiants (CRUD).
+Application en JavaFX qui permet de gérer une liste d’étudiants (CRUD).
  
 ## Fonctionnalités
  
@@ -8,11 +8,8 @@ Application de bureau simple en JavaFX qui permet de gérer une liste d’étudi
 - **Afficher** les étudiants dans un tableau
 - **Modifier** l’étudiant sélectionné
 - **Supprimer** l’étudiant sélectionné
- 
-Les données sont gardées en mémoire : elles sont perdues à la fermeture de l’application.
- 
+  
 ## Technologies
- 
 - Java 21
 - JavaFX 21
 - Maven
